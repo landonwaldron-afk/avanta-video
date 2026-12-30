@@ -62,7 +62,8 @@ footer a{color:var(--ink);display:inline-flex;align-items:center;min-height:44px
 <script>
 const v=document.getElementById('v'),p=document.getElementById('p'),m=document.getElementById('m'),src='v/master.m3u8';
 const fail=()=>{m.textContent='The video didn’t load. Check your connection, then refresh this page.'};
-if(window.Hls&&Hls.isSupported()){
+// iPhones use Apple's built-in player.
+if(window.MediaSource&&window.Hls&&Hls.isSupported()){
   // Start on the original 4K; step down only if the connection can't keep up.
   const h=new Hls({autoStartLoad:false,abrEwmaDefaultEstimate:4e7,maxBufferLength:40,maxBufferSize:12e7});
   let tries=0;

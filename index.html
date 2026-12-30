@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Is your online presence costing you jobs? | Avanta Digital</title>
+<meta name="description" content="How Avanta Digital helps landscapers get found on Google and turn visitors into estimate requests. 4½ minute video.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#060b3a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Avanta Digital">
+<meta property="og:title" content="Is your online presence costing you jobs?">
+<meta property="og:description" content="A 4½ minute video for landscapers from Avanta Digital.">
+<meta property="og:url" content="https://landonwaldron-afk.github.io/avanta-video/">
+<meta property="og:image" content="https://landonwaldron-afk.github.io/avanta-video/a/poster.jpg">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1080">
+<meta property="og:image:alt" content="Is your online presence costing you jobs? Avanta Digital">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="a/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="a/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="a/poster.jpg" as="image">
+<style>
+@font-face{font-family:Manrope;src:url(a/manrope.woff2) format("woff2");font-weight:200 800;font-display:swap}
+:root{--navy:#060b3a;--ink:#fff;--soft:#a9c1ff;--blue:#3d6bff;--gap:clamp(16px,3vw,40px);--out:cubic-bezier(.23,1,.32,1);color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{background:var(--navy);overflow-x:hidden}
+body{min-height:100vh;min-height:100dvh;display:grid;grid-template-rows:auto 1fr auto;font:500 16px/1.5 Manrope,system-ui,sans-serif;color:var(--ink);padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+header,footer{padding:clamp(16px,2.4vh,28px) var(--gap);width:100%;max-width:calc((100dvh - 190px)*16/9 + 2*var(--gap));min-width:min(100%,640px);margin:0 auto}
+header a{display:inline-flex;align-items:center;min-height:44px}
+header img{display:block;height:30px;width:auto;filter:brightness(0) invert(1)}
+main{display:grid;place-items:center;padding:0 var(--gap)}
+h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.frame{position:relative;width:100%;max-width:max(calc((100dvh - 190px)*16/9),min(100%,560px));aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 0 0 1px rgb(169 193 255/.16),0 30px 80px -20px rgb(0 0 0/.7)}
+video{display:block;width:100%;height:100%;object-fit:contain}
+.play{position:absolute;inset:0;width:100%;border:0;background:none;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.play span{position:absolute;left:47%;top:27%;translate:-50% -50%;width:clamp(56px,8.5vw,104px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--navy);box-shadow:0 12px 40px rgb(0 0 0/.45);transition:transform 160ms var(--out)}
+.play svg{width:42%;height:42%;margin-left:8%}
+.play:active span{transform:scale(.96)}
+@media(hover:hover) and (pointer:fine){.play:hover span{transform:scale(1.05)}.play:active span{transform:scale(.97)}footer a:hover{text-decoration-thickness:2px}}
+.play[hidden]{display:none}
+:focus-visible{outline:3px solid var(--soft);outline-offset:4px;border-radius:6px}
+.play:focus-visible{outline:0}.play:focus-visible span{outline:4px solid var(--blue);outline-offset:4px}
+footer{display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between;align-items:center;color:var(--soft)}
+footer a{color:var(--ink);display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
+@media(max-width:600px){main{padding:0}.frame{border-radius:0}}
+@media(prefers-reduced-motion:reduce){.play span{transition:none}}
+</style>
+</head>
+<body>
+<header><a href="https://www.goavantadigital.com/" aria-label="Avanta Digital website"><img src="a/logo.png" alt="" width="202" height="30"></a></header>
+<main>
+<h1>Is your online presence costing you jobs?</h1>
+<div class="frame">
+<video id="v" controls playsinline preload="none" poster="a/poster.jpg" width="1920" height="1080" aria-label="Avanta Digital video, 4 minutes 34 seconds"><track kind="captions" src="a/captions.vtt" srclang="en" label="English"></video>
+<button class="play" id="p" type="button" aria-label="Play video" hidden><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3.6v16.8a1 1 0 0 0 1.5.86l14-8.4a1 1 0 0 0 0-1.72l-14-8.4A1 1 0 0 0 6 3.6Z"/></svg></span></button>
+</div>
+</main>
+<footer><p id="m" role="status">Watch time: 4 min 34 sec</p><a href="https://www.goavantadigital.com/">Visit goavantadigital.com</a></footer>
+<noscript><p style="padding:16px">This video needs JavaScript turned on to play.</p></noscript>
+<script src="a/hls.js"></script>
+<script>
+const v=document.getElementById('v'),p=document.getElementById('p'),m=document.getElementById('m'),src='v/master.m3u8';
+const fail=()=>{m.textContent='The video didn’t load. Check your connection, then refresh this page.'};
+if(window.Hls&&Hls.isSupported()){
+  // Start on the original 4K; step down only if the connection can't keep up.
+  const h=new Hls({autoStartLoad:false,abrEwmaDefaultEstimate:4e7,maxBufferLength:40,maxBufferSize:12e7});
+  let tries=0;
+  h.on(Hls.Events.MANIFEST_PARSED,()=>{h.startLevel=h.levels.length-1});
+  h.on(Hls.Events.ERROR,(e,d)=>{if(!d.fatal)return;if(tries++<3){d.type===Hls.ErrorTypes.MEDIA_ERROR?h.recoverMediaError():h.startLoad()}else fail()});
+  h.loadSource(src);h.attachMedia(v);v.addEventListener('play',()=>h.startLoad(-1),{once:true});window.player=h;
+}else{v.src=src;v.addEventListener('error',fail)}
+v.controls=false;p.hidden=false;
+const go=()=>{p.hidden=true;v.controls=true;v.play().catch(()=>{});v.focus({preventScroll:true})};
+p.addEventListener('click',go);
+</script>
+</body>
+</html>

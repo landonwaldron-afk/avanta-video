@@ -1,1 +1,1 @@
-Avanta Digital video page. The 2160 stream is the original master, not recompressed. Player: hls.js (Apache-2.0).
+Avanta Digital video page. Streams in v2: 2160, 1080 and 720. Player: hls.js (Apache-2.0).

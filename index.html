@@ -61,11 +61,11 @@ footer a{color:var(--ink);display:inline-flex;align-items:center;min-height:44px
 <noscript><p style="padding:16px">This video needs JavaScript turned on to play.</p></noscript>
 <script src="a/hls.js"></script>
 <script>
-const v=document.getElementById('v'),p=document.getElementById('p'),m=document.getElementById('m'),src='v/master.m3u8';
+const v=document.getElementById('v'),p=document.getElementById('p'),m=document.getElementById('m'),src='v2/master.m3u8';
 const fail=()=>{m.textContent='The video didn’t load. Check your connection, then refresh this page.'};
 // iPhones use Apple's built-in player.
 if(window.MediaSource&&window.Hls&&Hls.isSupported()){
-  // Start on the original 4K; step down only if the connection can't keep up.
+  // Start on the 4K stream; step down only if the connection can't keep up.
   const h=new Hls({autoStartLoad:false,abrEwmaDefaultEstimate:4e7,maxBufferLength:40,maxBufferSize:12e7});
   let tries=0;
   h.on(Hls.Events.MANIFEST_PARSED,()=>{h.startLevel=h.levels.length-1});
